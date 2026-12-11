@@ -88,7 +88,7 @@
 		<dc:contributor id="translator-4">Paul Selver</dc:contributor>
 		<meta property="file-as" refines="#translator-4">Selver, Paul</meta>
 		<link href="https://en.wikipedia.org/wiki/Paul_Selver" refines="#translator-4" rel="schema:sameAs"/>
-		<link href="https://id.loc.gov/authorities/names/n82272449.html" refines="#translator-4" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/n82272439.html" refines="#translator-4" rel="schema:sameAs"/>
 		<meta property="role" refines="#translator-4" scheme="marc:relators">trl</meta>
 		<dc:contributor id="artist">Edvard Munch</dc:contributor>
 		<meta property="file-as" refines="#artist">Munch, Edvard</meta>
